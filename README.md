@@ -219,6 +219,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3731-find-missing-elements](https://github.com/kedarsutar-git/LeetCode-Solutions/tree/master/3731-find-missing-elements) |
 | [3760-maximum-substrings-with-distinct-start](https://github.com/kedarsutar-git/LeetCode-Solutions/tree/master/3760-maximum-substrings-with-distinct-start) |
 | [3934-smallest-unique-subarray](https://github.com/kedarsutar-git/LeetCode-Solutions/tree/master/3934-smallest-unique-subarray) |
+| [3945-digit-frequency-score](https://github.com/kedarsutar-git/LeetCode-Solutions/tree/master/3945-digit-frequency-score) |
 ## Linked List
 |  |
 | ------- |
@@ -281,6 +282,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3870-count-commas-in-range](https://github.com/kedarsutar-git/LeetCode-Solutions/tree/master/3870-count-commas-in-range) |
 | [3871-count-commas-in-range-ii](https://github.com/kedarsutar-git/LeetCode-Solutions/tree/master/3871-count-commas-in-range-ii) |
 | [3875-construct-uniform-parity-array-i](https://github.com/kedarsutar-git/LeetCode-Solutions/tree/master/3875-construct-uniform-parity-array-i) |
+| [3945-digit-frequency-score](https://github.com/kedarsutar-git/LeetCode-Solutions/tree/master/3945-digit-frequency-score) |
 ## Recursion
 |  |
 | ------- |
