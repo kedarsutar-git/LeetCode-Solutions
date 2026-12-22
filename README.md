@@ -165,6 +165,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3194-minimum-average-of-smallest-and-largest-elements](https://github.com/kedarsutar-git/LeetCode-Solutions/tree/master/3194-minimum-average-of-smallest-and-largest-elements) |
 | [3232-find-if-digit-game-can-be-won](https://github.com/kedarsutar-git/LeetCode-Solutions/tree/master/3232-find-if-digit-game-can-be-won) |
 | [3285-find-indices-of-stable-mountains](https://github.com/kedarsutar-git/LeetCode-Solutions/tree/master/3285-find-indices-of-stable-mountains) |
+| [3287-find-the-maximum-sequence-value-of-array](https://github.com/kedarsutar-git/LeetCode-Solutions/tree/master/3287-find-the-maximum-sequence-value-of-array) |
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/kedarsutar-git/LeetCode-Solutions/tree/master/3289-the-two-sneaky-numbers-of-digitville) |
 | [3364-minimum-positive-sum-subarray](https://github.com/kedarsutar-git/LeetCode-Solutions/tree/master/3364-minimum-positive-sum-subarray) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/kedarsutar-git/LeetCode-Solutions/tree/master/3411-maximum-subarray-with-equal-products) |
@@ -392,6 +393,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1486-xor-operation-in-an-array](https://github.com/kedarsutar-git/LeetCode-Solutions/tree/master/1486-xor-operation-in-an-array) |
 | [1684-count-the-number-of-consistent-strings](https://github.com/kedarsutar-git/LeetCode-Solutions/tree/master/1684-count-the-number-of-consistent-strings) |
 | [2220-minimum-bit-flips-to-convert-number](https://github.com/kedarsutar-git/LeetCode-Solutions/tree/master/2220-minimum-bit-flips-to-convert-number) |
+| [3287-find-the-maximum-sequence-value-of-array](https://github.com/kedarsutar-git/LeetCode-Solutions/tree/master/3287-find-the-maximum-sequence-value-of-array) |
 | [3750-minimum-number-of-flips-to-reverse-binary-string](https://github.com/kedarsutar-git/LeetCode-Solutions/tree/master/3750-minimum-number-of-flips-to-reverse-binary-string) |
 | [4030-check-ascii-palindromic](https://github.com/kedarsutar-git/LeetCode-Solutions/tree/master/4030-check-ascii-palindromic) |
 ## Two Pointers
@@ -546,6 +548,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/kedarsutar-git/LeetCode-Solutions/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/kedarsutar-git/LeetCode-Solutions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2560-house-robber-iv](https://github.com/kedarsutar-git/LeetCode-Solutions/tree/master/2560-house-robber-iv) |
+| [3287-find-the-maximum-sequence-value-of-array](https://github.com/kedarsutar-git/LeetCode-Solutions/tree/master/3287-find-the-maximum-sequence-value-of-array) |
 ## Sorting
 |  |
 | ------- |
